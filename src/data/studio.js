@@ -1,0 +1,38 @@
+export const STUDIO_DATA = {
+  title: 'Studio',
+  introParagraphs: [
+    'JuicyLads is a one-man illustration studio — one illustrator, no account layers, no handoffs.',
+    'Every job starts as a drawing and stays a drawing: loud characters, wet ink, wonky shapes, then pushed through digital colour and motion for film, packaging and campaigns.',
+    'Big companies come for the expression and stay for the deadlines. The studio plugs into your team, keeps the scribble alive and ships work that looks drawn by a person, because it was.',
+  ],
+  deliverables: [
+    'Illustration',
+    'Character Design',
+    'Brand Mascots',
+    'Packaging & Label Art',
+    'Campaign Key Art',
+    'Editorial & Covers',
+    'Motion & Animation',
+    'Murals & Windows',
+    'Merch & Apparel',
+    'Storyboards',
+    'Type & Lettering',
+    'Art Direction',
+  ],
+  clients: [
+    'Mondo',
+    'Paper Plane',
+    'Hot Sauce Co.',
+    'Studio Foam',
+    'Night School',
+    'Bigmouth',
+    'Cardboard',
+    'Soft Serve Social',
+    'Day Off Club',
+  ],
+  contact: [
+    'hello@juicylads.com',
+    '@juicylads',
+    'Available for commissions.',
+  ],
+};

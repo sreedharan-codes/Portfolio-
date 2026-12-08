@@ -1,0 +1,78 @@
+/* =========================================
+   TEXT-STAGGER PILL HOVER ANIMATION
+   ========================================= */
+.stagger-label {
+  display: inline-flex;
+  align-items: center;
+  overflow: hidden;
+  height: 18px;
+  line-height: 18px;
+}
+
+.stagger-char {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  height: 18px;
+  line-height: 18px;
+}
+
+.stagger-char-primary,
+.stagger-char-clone {
+  display: block;
+  height: 18px;
+  line-height: 18px;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--char-index, 0) * 10ms);
+}
+
+.stagger-char-clone {
+  position: absolute;
+  top: 18px;
+  left: 0;
+}
+
+.nav-link-pill:hover .stagger-char-primary,
+.nav-strip-btn:hover .stagger-char-primary {
+  transform: translateY(-18px);
+}
+
+.nav-link-pill:hover .stagger-char-clone,
+.nav-strip-btn:hover .stagger-char-clone {
+  transform: translateY(-18px);
+}
+
+/* =========================================
+   SWATCH BEAST CONTINUOUS ROTATION
+   ========================================= */
+@keyframes swatchRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   REDUCED MOTION SUPPORT
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  .swatch-beast-svg,
+  .lab-type-specimen.is-bouncing {
+    animation: none !important;
+  }
+
+  .stagger-char-primary,
+  .stagger-char-clone,
+  .row-muted,
+  .row-arrow,
+  .archive-tile,
+  .nav-pill,
+  .nav-strip-btn,
+  .nav-swatch-btn,
+  .works-thumb-img,
+  .beyond-media {
+    transition: none !important;
+  }
+}

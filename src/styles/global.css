@@ -1,0 +1,134 @@
+:root {
+  --bg: #252529;
+  --fg: #9e86b8;
+  --pill-bg: #9e86b8;
+  --pill-text: #252529;
+  --font-display: 'Barlow Semi Condensed', sans-serif;
+  --font-hand: 'Delicious Handrawn', cursive;
+  --font-ui: 'Inter', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  transition: background-color 0.24s ease, color 0.24s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.app-shell {
+  position: relative;
+  min-height: 100dvh;
+  width: 100%;
+}
+
+.app-shell.is-locked-viewport {
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.app-main {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.display-heading {
+  font-family: var(--font-display);
+  font-size: 68px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: normal;
+  color: var(--fg);
+}
+
+.hand-bracket-label {
+  font-family: var(--font-hand);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.8px;
+  letter-spacing: 1.28px;
+  color: var(--fg);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.split-text-visual {
+  display: inline;
+}
+
+.split-word-group {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.split-unit-wrap {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.split-unit {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+@media (max-width: 1024px) {
+  .display-heading {
+    font-size: 52px;
+    line-height: 1.15;
+  }
+}
