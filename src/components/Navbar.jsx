@@ -162,7 +162,7 @@ export default function Navbar() {
       <nav className="nav-row" aria-label="Primary Navigation">
         {/* Wordmark Pill */}
         <a
-          href="/#landing"
+          href={`${import.meta.env.BASE_URL}#landing`}
           onClick={handleBrandClick}
           className="nav-pill nav-wordmark-pill"
           aria-label="Sreedharan Home"
